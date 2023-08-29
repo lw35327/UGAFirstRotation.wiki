@@ -1,4 +1,4 @@
-Welcome to the UGAFirstRotation wiki!
+Welcome to the UGAFirstRotation in Bob Schmitz lab wiki!
 Hello!
 ***
 ## 8/16-19
@@ -40,4 +40,30 @@ BLASTn for nucleotide.
 
 
 ## 8/28-29
+
+* Joined Sohyon and listened to her project related to the WUSU protein and the shape of corn. Abnormal express in central organizing center?
+* Joined Haidong with his bioinformatcis Python and R introductory meeting with Alex. Learnt about script pipelines.
+
+* Generated BLASTn file with .html format:
+
+#!/bin/bash
+#SBATCH --job-name=testBLAST/            
+#SBATCH --partition=batch    /           
+#SBATCH --ntasks=1            /          
+#SBATCH --cpus-per-task=1      /         
+#SBATCH --mem=65GB              /      
+#SBATCH --time=1:00:00           /     
+#SBATCH --output=%x_%j.out        /     
+#SBATCH --mail-user=lw35327@uga.edu/    
+#SBATCH --mail-type=ALL            
+
+ml BLAST+/2.12.0-gompi-2020b     
+
+makeblastdb -in /scratch/lw35327/BEDToolstest/Sb_ACR/Sorghum_bicolor_var_BTx623.mainGenome.fasta -out ZmBLASTdb -dbtype nucl/
+blastn -query /scratch/lw35327/BEDToolstest/Zm_ACR/zm_test_ACR.fa -db ZmBLASTdb -out zm_ACR_compare_Sb.html
+
+
+Notice: need to create database for blast first. Can write pipelines in shell script.
+
+
 
