@@ -65,5 +65,5 @@ blastn -query /scratch/lw35327/BEDToolstest/Zm_ACR/zm_test_ACR.fa -db ZmBLASTdb 
 
 Notice: need to create database for blast first. Can write pipelines in shell script.
 
-
+Use dos2unix command to change file format from DOS to UNIX. Tab-key issue!
 
