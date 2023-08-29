@@ -47,14 +47,14 @@ BLASTn for nucleotide.
 * Generated BLASTn file with .html format:
 
 #!/bin/bash
-#SBATCH --job-name=testBLAST/            
-#SBATCH --partition=batch    /           
-#SBATCH --ntasks=1            /          
-#SBATCH --cpus-per-task=1      /         
-#SBATCH --mem=65GB              /      
-#SBATCH --time=1:00:00           /     
-#SBATCH --output=%x_%j.out        /     
-#SBATCH --mail-user=lw35327@uga.edu/    
+#SBATCH --job-name=testBLAST           
+#SBATCH --partition=batch             
+#SBATCH --ntasks=1                    
+#SBATCH --cpus-per-task=1             
+#SBATCH --mem=65GB                   
+#SBATCH --time=1:00:00              
+#SBATCH --output=%x_%j.out           
+#SBATCH --mail-user=lw35327@uga.edu  
 #SBATCH --mail-type=ALL            
 
 ml BLAST+/2.12.0-gompi-2020b     
