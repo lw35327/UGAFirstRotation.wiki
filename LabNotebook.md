@@ -76,4 +76,4 @@ Use dos2unix command to change file format from DOS to UNIX. Tab-key issue!
 
 * Read blast data using Python
 * Want to filter the significant result based on e-values of the blast output (the lower the smaller chance that it is a chance result)
-* Generated histogram (seaborn package) to see the distribution of e-values and stats (pandas) (want to know cutoff e-value - where to filter)
+* Generated and manipulated the limits to a histogram (seaborn package) to see the distribution of e-values and stats (pandas) (want to know cutoff e-value - where to filter)
