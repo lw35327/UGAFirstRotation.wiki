@@ -60,10 +60,20 @@ BLASTn for nucleotide.
 ml BLAST+/2.12.0-gompi-2020b     
 
 makeblastdb -in /scratch/lw35327/BEDToolstest/Sb_ACR/Sorghum_bicolor_var_BTx623.mainGenome.fasta -out ZmBLASTdb -dbtype nucl/
-blastn -query /scratch/lw35327/BEDToolstest/Zm_ACR/zm_test_ACR.fa -db ZmBLASTdb -out zm_ACR_compare_Sb.html
+blastn -query /scratch/lw35327/BEDToolstest/Zm_ACR/zm_test_ACR.fa -db ZmBLASTdb -out zm_ACR_compare_Sb.html -outfmt 6
 
 
 Notice: need to create database for blast first. Can write pipelines in shell script.
 
 Use dos2unix command to change file format from DOS to UNIX. Tab-key issue!
 
+---change the output format to 6, as the files you sent me are going to be pretty hard to work with downstream
+
+
+
+
+## 9/1
+
+* Read blast data using Python
+* Want to filter the significant result based on e-values of the blast output (the lower the smaller chance that it is a chance result)
+* Generated histogram (seaborn package) to see the distribution of e-values and stats (pandas) (want to know cutoff e-value - where to filter)
