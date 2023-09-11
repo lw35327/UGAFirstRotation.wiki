@@ -91,3 +91,6 @@ Use dos2unix command to change file format from DOS to UNIX. Tab-key issue!
 ## 9/11
 
 Remember to profile python command when it takes unusual long time to run.
+
+* Filtered out using overlapping length shorter than 50% quantile
+* Tried to count what is left but took very long to run the code
