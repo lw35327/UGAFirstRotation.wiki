@@ -85,3 +85,9 @@ Use dos2unix command to change file format from DOS to UNIX. Tab-key issue!
 * Filtered out eval using 75% quantile
 * Filter out using overlapping length (if too short it might be chance)
 * Plot histogram of length
+
+
+
+## 9/11
+
+Remember to profile python command when it takes unusual long time to run.
