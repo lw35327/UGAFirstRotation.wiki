@@ -98,9 +98,12 @@ Remember to profile python command when it takes unusual long time to run.
 
 ## 9/12
 
-* Keep an excel track of numbers: # of ACRs, # of ACRs after filtering, Avg ACR length, for Zm vs Sb and Sb vs Zm
+* Keep an excel track of numbers: # of ACRs, # of ACRs after filtering, Avg ACR length, for Zm vs Sb and Sb vs Zm, to see if things start to make sense
 * Reciprocal best hit - compare Zm ACR with Sb ACR after filtering to see how many are overlapping (not enough time to do)
 * Reduce peak width of ACRs (500 given in the bed file --> condense down to 150 -> 100 -> 50) -- maybe quickest way to do is take 100 seq off from each side of every ACR region? 
 
 
 Downstream questions: these ACRs in common conserved over time of evolution -- might be biological important based on their evolutionary rate!
+
+
+* to do: see how to write Python script, set up VS code to cluster, bypass the two step authentication 
