@@ -120,9 +120,9 @@ Downstream questions: these ACRs in common conserved over time of evolution -- m
 
 ### Schematic path of ACR project
 
-1. Receive bed files on ACR (500bp of region) and genome fasta files 
+1. Receive bed files on ACR (500bp of region) and genome fasta files -> bedtool to get ACR sequences as .fasta 
 
-2. bedtool to get ACR sequences as .fasta -> blast to align ACR with other sepcies genome 
+2. blast to align ACR with other sepcies genome 
 
 3. read (parse) blast.txt output in Python (use argparse to run in command lines) 
 
@@ -133,4 +133,28 @@ Downstream questions: these ACRs in common conserved over time of evolution -- m
 6. compare ACRs positions in two species (reciprocal best hits, not done), if overlap may have biological importance thru evolution. 
 
 
-Reduce initial bed file to 250bp ACR -> repeat above...
+7. Reduce initial bed file to 250bp ACR -> repeat above...
+
+Reduced bed file path: /scratch/lw35327/ReduceACR/zm_acr_reduced_250.bed
+
+Python module: Python/3.10.4-GCCcore-11.3.0
+
+Code:
+
+genome path:/scratch/lw35327/ReduceACR/genomes/Sorghum_bicolor_var_BTx623.mainGenome.fasta
+
+Zm-B73-REFERENCE-NAM-5.0.fa
+
+--------
+1. shell script
+
+ml BEDTools/2.30.0-GCC-11.3.0
+
+bedtools getfasta -fi /scratch/lw35327/BEDToolstest/Zm-B73-REFERENCE-NAM-5.0/Zm-B73-REFERENCE-NAM-5.0.fa -bed /scratch/lw35327/03.peak_assignment/zm_dir/zm_acr_classification.no_exons.all_ACRs.classified.sorted.bed -fo /scratch/lw35327/zm_test_ACR.fa
+
+
+path: /scratch/lw35327/ReduceACR/zm_ACR_reduced_250.fa
+
+
+3.
+ml BLAST+/2.13.0-gompi-2022a
