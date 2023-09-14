@@ -114,3 +114,10 @@ Downstream questions: these ACRs in common conserved over time of evolution -- m
 * Wrote .py to cut down width of ACRs in bed files ft. Pablo
 * Downloaded windows terminal
 
+
+
+
+
+### Schematic path of ACR project
+
+Receive bed files on ACR and genome fasta files -> bedtool to get ACR sequences as .fasta -> blast to align ACR with other sepcies genome -> read (parse) blast.txt output in Python (use argparse to run in command lines) -> filter down based on e value and 
