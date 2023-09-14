@@ -120,6 +120,17 @@ Downstream questions: these ACRs in common conserved over time of evolution -- m
 
 ### Schematic path of ACR project
 
-Receive bed files on ACR (500bp of region) and genome fasta files -> bedtool to get ACR sequences as .fasta -> blast to align ACR with other sepcies genome -> read (parse) blast.txt output in Python (use argparse to run in command lines) -> filter down based on e value (need small) and alignment length (need sufficiently long ones) -> count numbers of ACRs left -> compare ACRs positions in two species (reciprocal best hits, not done), if overlap may have biological importance thru evolution. 
+1. Receive bed files on ACR (500bp of region) and genome fasta files 
+
+2. bedtool to get ACR sequences as .fasta -> blast to align ACR with other sepcies genome 
+
+3. read (parse) blast.txt output in Python (use argparse to run in command lines) 
+
+4. filter down based on e value (need small) and alignment length (need sufficiently long ones) 
+
+5. count numbers of ACRs left 
+
+6. compare ACRs positions in two species (reciprocal best hits, not done), if overlap may have biological importance thru evolution. 
+
 
 Reduce initial bed file to 250bp ACR -> repeat above...
