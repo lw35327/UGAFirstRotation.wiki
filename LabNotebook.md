@@ -107,3 +107,10 @@ Downstream questions: these ACRs in common conserved over time of evolution -- m
 
 
 * to do: see how to write Python script, set up VS code to cluster, bypass the two step authentication 
+
+
+## 9/14
+
+* Wrote .py to cut down width of ACRs in bed files ft. Pablo
+* Downloaded windows terminal
+
