@@ -158,3 +158,9 @@ path: /scratch/lw35327/ReduceACR/zm_ACR_reduced_250.fa
 
 3.
 ml BLAST+/2.13.0-gompi-2022a
+
+
+
+## 9/15
+
+* filtered 500 & 150 back to bed file -- more biological problems
