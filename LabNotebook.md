@@ -162,5 +162,18 @@ ml BLAST+/2.13.0-gompi-2022a
 
 
 ## 9/15
+The # of ACRs is fewer with shorter bps - don't make sense! Need troubleshoot.
 
-* filtered 500 & 150 back to bed file -- more biological problems
+* filtered 500 & 150 back to bed file -- more biological problems, see what ACRs were left out with shorter bps.
+
+
+##9/18
+
+* Reciprocal best hit of 500bp ACR (sb vs zm) only and 150bp ACR (for both zm and sb)
+
+* Continued troubleshooting: 
+1. try to reduce ACR bps using others ways - previously take n/2 bps on each side of the original 500bp ACR bedfile, now take n bps off from beginning and end -- still fewer counts of ACR...
+
+2. take a look of mismatches
+
+
