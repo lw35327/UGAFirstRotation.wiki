@@ -174,6 +174,6 @@ The # of ACRs is fewer with shorter bps - don't make sense! Need troubleshoot.
 * Continued troubleshooting: 
 1. try to reduce ACR bps using others ways - previously take n/2 bps on each side of the original 500bp ACR bedfile, now take n bps off from beginning and end -- still fewer counts of ACR...
 
-2. take a look of mismatches
+2. take a look of mismatches and percent identity -- no big difference can tell 
 
 
